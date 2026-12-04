@@ -1,0 +1,36 @@
+# Project list shown on the GitHub profile (README.md).
+#
+# scripts/update_readme.py fills each group with the repository's description,
+# language, latest release and last push date from the GitHub API.
+# Only public repositories are shown; private names in this file are skipped.
+# Within a group, repositories are listed by most recent push.
+
+user = "Nkzono99"
+
+# Public repositories that are not in any group appear under "Other recent work"
+# when they were pushed within this many days (forks and archived ones excluded).
+recent_days = 90
+
+# Never shown, in groups or under "Other recent work".
+exclude = ["Nkzono99", "examples", "test"]
+
+[[group]]
+title = "Simulation codes"
+repos = ["BEACH", "GRAIN", "sheath-model", "tribocharging-fortran", "vdist-solver-fortran"]
+
+[[group]]
+title = "Analysis tools"
+repos = ["emout", "sopran"]
+
+[[group]]
+title = "Research workflow with AI agents"
+repos = ["hubops", "runops", "obsops", "paperops", "unwrite", "literature-graph-map"]
+
+[[group]]
+title = "Fortran / HPC libraries"
+repos = ["ohhelp2", "finbound", "ewald2p-recip", "futils"]
+
+# Used when a repository has no description on GitHub, or to override it.
+[descriptions]
+paperops = "Write a research paper with an AI agent: the agent drafts claims, figures and text, and the author's edits become style rules."
+tribocharging-fortran = "Fortran 2008 library for contact (triboelectric) charging of insulating grains, usable from DEM, BEM and particle-tracking codes."
