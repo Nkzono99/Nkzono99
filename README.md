@@ -10,9 +10,9 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [GRAIN](https://github.com/Nkzono99/GRAIN) | GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings. | Python | [v0.3.0](https://github.com/Nkzono99/GRAIN/releases/tag/v0.3.0) | 2026-12-04 |
+| [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran) | Fortran 2008 library for contact (triboelectric) charging of insulating grains, usable from DEM, BEM and particle-tracking codes. | Fortran | [v0.2.0](https://github.com/Nkzono99/tribocharging-fortran/releases/tag/v0.2.0) | 2026-12-04 |
+| [GRAIN](https://github.com/Nkzono99/GRAIN) | GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings. | Fortran | [v0.4.0](https://github.com/Nkzono99/GRAIN/releases/tag/v0.4.0) | 2026-12-04 |
 | [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.3.4](https://github.com/Nkzono99/sheath-model/releases/tag/v0.3.4) | 2026-12-04 |
-| [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran) | Fortran 2008 library for contact (triboelectric) charging of insulating grains, usable from DEM, BEM and particle-tracking codes. | Fortran |  | 2026-12-03 |
 | [BEACH](https://github.com/Nkzono99/BEACH) | BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools. | Fortran | [v4.4.0](https://github.com/Nkzono99/BEACH/releases/tag/v4.4.0) | 2026-11-29 |
 | [vdist-solver-fortran](https://github.com/Nkzono99/vdist-solver-fortran) | Velocity distribution solver for python written in Fortran | Fortran | [v1.9.0](https://github.com/Nkzono99/vdist-solver-fortran/releases/tag/v1.9.0) | 2026-11-19 |
 
@@ -20,14 +20,14 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [sopran](https://github.com/Nkzono99/sopran) | Satellite Observation Package for Retrieval, Analysis, and Navigation | Python |  | 2026-12-03 |
+| [sopran](https://github.com/Nkzono99/sopran) | Satellite Observation Package for Retrieval, Analysis, and Navigation | Python |  | 2026-12-04 |
 | [emout](https://github.com/Nkzono99/emout) | A Python library for loading, analyzing, and visualizing EMSES simulation output files. | Python | [v2.23.1](https://github.com/Nkzono99/emout/releases/tag/v2.23.1) | 2026-11-05 |
 
 ### Research workflow with AI agents
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [hubops](https://github.com/Nkzono99/hubops) | An agent workspace for running research projects (runops simulations, obsops analyses) and their papers | Python | [v0.4.0](https://github.com/Nkzono99/hubops/releases/tag/v0.4.0) | 2026-12-04 |
+| [hubops](https://github.com/Nkzono99/hubops) | An agent workspace for running research projects (runops simulations, obsops analyses) and their papers | Python | [v0.6.0](https://github.com/Nkzono99/hubops/releases/tag/v0.6.0) | 2026-12-04 |
 | [runops](https://github.com/Nkzono99/runops) | A run management CLI for Slurm-based HPC simulations, supporting parameter surveys, provenance tracking, multi-simulator adapters, and run-centric analysis workflows. | Python | [v2.11.0](https://github.com/Nkzono99/runops/releases/tag/v2.11.0) | 2026-12-03 |
 | [paperops](https://github.com/Nkzono99/paperops) | Write a research paper with an AI agent: the agent drafts claims, figures and text, and the author's edits become style rules. | Python | [v2.8.0](https://github.com/Nkzono99/paperops/releases/tag/v2.8.0) | 2026-12-03 |
 | [obsops](https://github.com/Nkzono99/obsops) | Project harness for satellite observation data analysis with AI agents | Python |  | 2026-12-02 |
