@@ -10,8 +10,8 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
+| [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.4.0](https://github.com/Nkzono99/sheath-model/releases/tag/v0.4.0) | 2026-12-09 |
 | [BEACH](https://github.com/Nkzono99/BEACH) | BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools. | Fortran | [v4.6.0](https://github.com/Nkzono99/BEACH/releases/tag/v4.6.0) | 2026-12-08 |
-| [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.3.5](https://github.com/Nkzono99/sheath-model/releases/tag/v0.3.5) | 2026-12-08 |
 | [GRAIN](https://github.com/Nkzono99/GRAIN) | GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings. | Fortran | [v0.4.1](https://github.com/Nkzono99/GRAIN/releases/tag/v0.4.1) | 2026-12-07 |
 | [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran) | Fortran 2008 library for contact (triboelectric) charging of insulating grains, usable from DEM, BEM and particle-tracking codes. | Fortran | [v0.3.0](https://github.com/Nkzono99/tribocharging-fortran/releases/tag/v0.3.0) | 2026-12-06 |
 | [vdist-solver-fortran](https://github.com/Nkzono99/vdist-solver-fortran) | Velocity distribution solver for python written in Fortran | Fortran | [v1.9.0](https://github.com/Nkzono99/vdist-solver-fortran/releases/tag/v1.9.0) | 2026-11-19 |
@@ -38,8 +38,8 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.3.8](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.3.8) | 2026-12-07 |
-| [finbound](https://github.com/Nkzono99/finbound) | Internal boundary processing library for Fortran. | Fortran | [v0.7.1](https://github.com/Nkzono99/finbound/releases/tag/v0.7.1) | 2026-09-22 |
+| [finbound](https://github.com/Nkzono99/finbound) | Internal boundary processing library for Fortran. | Fortran | [v0.7.2](https://github.com/Nkzono99/finbound/releases/tag/v0.7.2) | 2026-12-09 |
+| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.4.1](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.4.1) | 2026-12-08 |
 | [ewald2p-recip](https://github.com/Nkzono99/ewald2p-recip) | Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges. | Fortran |  | 2026-03-19 |
 | [futils](https://github.com/Nkzono99/futils) | Utility library for Fortran. | Fortran |  | 2025-05-02 |
 
