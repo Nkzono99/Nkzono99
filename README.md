@@ -20,15 +20,15 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [sopran](https://github.com/Nkzono99/sopran) | Satellite Observation Package for Retrieval, Analysis, and Navigation | Python |  | 2026-12-15 |
+| [sopran](https://github.com/Nkzono99/sopran) | Satellite Observation Package for Retrieval, Analysis, and Navigation | Python |  | 2026-12-16 |
 | [emout](https://github.com/Nkzono99/emout) | A Python library for loading, analyzing, and visualizing EMSES simulation output files. | Python | [v2.24.0](https://github.com/Nkzono99/emout/releases/tag/v2.24.0) | 2026-12-13 |
 
 ### Research workflow with AI agents
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [hubops](https://github.com/Nkzono99/hubops) | An agent workspace for running research projects (runops simulations, obsops analyses) and their papers | Python | [v0.16.0](https://github.com/Nkzono99/hubops/releases/tag/v0.16.0) | 2026-12-15 |
-| [paperops](https://github.com/Nkzono99/paperops) | Write a research paper with an AI agent: the agent drafts claims, figures and text, and the author's edits become style rules. | Python | [v2.8.2](https://github.com/Nkzono99/paperops/releases/tag/v2.8.2) | 2026-12-15 |
+| [paperops](https://github.com/Nkzono99/paperops) | Write a research paper with an AI agent: the agent drafts claims, figures and text, and the author's edits become style rules. | Python | [v2.9.0](https://github.com/Nkzono99/paperops/releases/tag/v2.9.0) | 2026-12-16 |
+| [hubops](https://github.com/Nkzono99/hubops) | An agent workspace for running research projects (runops simulations, obsops analyses) and their papers | Python | [v0.18.0](https://github.com/Nkzono99/hubops/releases/tag/v0.18.0) | 2026-12-16 |
 | [obsops](https://github.com/Nkzono99/obsops) | Project harness for satellite observation data analysis with AI agents | Python |  | 2026-12-15 |
 | [runops](https://github.com/Nkzono99/runops) | A run management CLI for Slurm-based HPC simulations, supporting parameter surveys, provenance tracking, multi-simulator adapters, and run-centric analysis workflows. | Python | [v2.14.1](https://github.com/Nkzono99/runops/releases/tag/v2.14.1) | 2026-12-15 |
 | [literature-graph-map](https://github.com/Nkzono99/literature-graph-map) | テーマ別の論文比較表と関係図をまとめる文献マップ | Python |  | 2026-12-11 |
@@ -47,7 +47,7 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [transplate](https://github.com/Nkzono99/transplate) | Transparent bilingual LaTeX manuscript review desktop (transparent + translate). | TypeScript | [v0.2.39](https://github.com/Nkzono99/transplate/releases/tag/v0.2.39) | 2026-12-16 |
+| [transplate](https://github.com/Nkzono99/transplate) | Transparent bilingual LaTeX manuscript review desktop (transparent + translate). | TypeScript | [v0.2.42](https://github.com/Nkzono99/transplate/releases/tag/v0.2.42) | 2026-12-16 |
 | [profileops](https://github.com/Nkzono99/profileops) | Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files | Python |  | 2026-12-13 |
 | [DRIFT](https://github.com/Nkzono99/DRIFT) | DRIFT (Dust Release, Impact, and Flight Tracker): a forward test-particle simulator for charged dust, with a Fortran MPI core and a Python workflow for fields, charging and release inputs. | Python | [v0.2.0](https://github.com/Nkzono99/DRIFT/releases/tag/v0.2.0) | 2026-12-13 |
 | [runops-index](https://github.com/Nkzono99/runops-index) | Index of simulators that runops can run: what each answers, its adapter package and how far it is verified | Python |  | 2026-12-11 |
