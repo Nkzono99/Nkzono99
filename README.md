@@ -10,8 +10,8 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [BEACH](https://github.com/Nkzono99/BEACH) | BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools. | Fortran | [v4.10.0](https://github.com/Nkzono99/BEACH/releases/tag/v4.10.0) | 2026-12-23 |
-| [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.14.0](https://github.com/Nkzono99/sheath-model/releases/tag/v0.14.0) | 2026-12-22 |
+| [BEACH](https://github.com/Nkzono99/BEACH) | BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools. | Fortran | [v4.10.2](https://github.com/Nkzono99/BEACH/releases/tag/v4.10.2) | 2026-12-23 |
+| [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.15.0](https://github.com/Nkzono99/sheath-model/releases/tag/v0.15.0) | 2026-12-23 |
 | [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran) | Fortran 2008 library for contact (triboelectric) charging of insulating grains, usable from DEM, BEM and particle-tracking codes. | Fortran | [v0.3.1](https://github.com/Nkzono99/tribocharging-fortran/releases/tag/v0.3.1) | 2026-12-17 |
 | [GRAIN](https://github.com/Nkzono99/GRAIN) | GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings. | Fortran | [v0.6.0](https://github.com/Nkzono99/GRAIN/releases/tag/v0.6.0) | 2026-12-17 |
 | [vdist-solver-fortran](https://github.com/Nkzono99/vdist-solver-fortran) | Velocity distribution solver for python written in Fortran | Fortran | [v1.9.0](https://github.com/Nkzono99/vdist-solver-fortran/releases/tag/v1.9.0) | 2026-12-11 |
@@ -47,6 +47,8 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
+| [umbra](https://github.com/Nkzono99/umbra) | UMBRA: 3-D MHD of a stellar wind around an absorbing, resistive body (the Moon) and its wake. Fortran + MPI, derived from OpenMHD. |  |  | 2026-12-24 |
+| [NAGI](https://github.com/Nkzono99/NAGI) | Noise-free Advection Grid Integrator: electrostatic Vlasov-Poisson solver on phase-space grids | Fortran |  | 2026-12-24 |
 | [transplate](https://github.com/Nkzono99/transplate) | Transparent bilingual LaTeX manuscript review desktop (transparent + translate). | TypeScript | [v0.2.57](https://github.com/Nkzono99/transplate/releases/tag/v0.2.57) | 2026-12-22 |
 | [profileops](https://github.com/Nkzono99/profileops) | Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files | Python |  | 2026-12-17 |
 | [DRIFT](https://github.com/Nkzono99/DRIFT) | DRIFT (Dust Release, Impact, and Flight Tracker): a forward test-particle simulator for charged dust, with a Fortran MPI core and a Python workflow for fields, charging and release inputs. | Python | [v0.2.0](https://github.com/Nkzono99/DRIFT/releases/tag/v0.2.0) | 2026-12-17 |
