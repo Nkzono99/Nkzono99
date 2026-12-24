@@ -2,8 +2,12 @@
 #
 # scripts/update_readme.py fills each group with the repository's description,
 # language, latest release and last push date from the GitHub API.
-# Only public repositories are shown; private names in this file are skipped.
+# Names in `repos` are shown only when the repository is public.
 # Within a group, repositories are listed by most recent push.
+#
+# A code whose repository is private goes in [[group.private]] with its name,
+# description and language written here. It is listed after the public ones,
+# without a link, and nothing about it is read from the API.
 
 user = "Nkzono99"
 
@@ -16,19 +20,37 @@ exclude = ["Nkzono99", "examples", "test"]
 
 [[group]]
 title = "Simulation codes"
-repos = ["BEACH", "GRAIN", "sheath-model", "tribocharging-fortran", "vdist-solver-fortran"]
+repos = ["BEACH", "GRAIN", "umbra", "NAGI", "DRIFT"]
+
+[[group.private]]
+name = "MPIEMSES3D"
+description = "EMSES: 3-D particle-in-cell simulator (electromagnetic and electrostatic) for spacecraft and lunar-surface charging, parallelized with MPI and OhHelp load balancing."
+language = "Fortran"
+
+[[group.private]]
+name = "TALUS"
+description = "TetrAhedral pLasma-sUrface Simulator: 3-D electrostatic particle-in-cell on unstructured tetrahedral meshes, for the charging of dielectric and floating-conductor surfaces."
+language = "C++"
+
+[[group]]
+title = "Theory and analytical models"
+repos = ["sheath-model", "tribocharging-fortran"]
 
 [[group]]
 title = "Analysis tools"
-repos = ["emout", "sopran"]
+repos = ["emout", "sopran", "vdist-solver-fortran"]
 
 [[group]]
 title = "Research workflow with AI agents"
-repos = ["hubops", "runops", "obsops", "paperops", "unwrite", "literature-graph-map"]
+repos = ["hubops", "runops", "obsops", "paperops", "unwrite", "literature-graph-map", "runops-index"]
 
 [[group]]
 title = "Fortran / HPC libraries"
 repos = ["ohhelp2", "finbound", "ewald2p-recip", "futils"]
+
+[[group]]
+title = "Applications"
+repos = ["transplate"]
 
 # Used when a repository has no description on GitHub, or to override it.
 [descriptions]

@@ -3,8 +3,9 @@
 
 The list goes between the START and END markers in README.md; the rest of the
 README is left as written. Repositories come from GET /users/{user}/repos,
-which returns public repositories only, so private names never reach the page
-even when GITHUB_TOKEN belongs to the user.
+which returns public repositories only, so a private name reaches the page only
+when it is written under [[group.private]] in projects.toml, even when
+GITHUB_TOKEN belongs to the user.
 
     GITHUB_TOKEN=... python3 scripts/update_readme.py          # rewrite README.md
     GITHUB_TOKEN=... python3 scripts/update_readme.py --check  # exit 1 if stale
@@ -82,7 +83,17 @@ def row(repo: dict, descriptions: dict[str, str]) -> str:
     return f"| [{name}]({repo['html_url']}) | {cell(desc)} | {lang} | {tag} | {pushed} |"
 
 
-def table(title: str, repos: list[dict], descriptions: dict[str, str]) -> list[str]:
+def private_row(entry: dict) -> str:
+    desc = cell(entry.get("description", ""))
+    return f"| {cell(entry['name'])} (private) | {desc} | {entry.get('language', '')} |  |  |"
+
+
+def table(
+    title: str,
+    repos: list[dict],
+    descriptions: dict[str, str],
+    private: list[dict] | None = None,
+) -> list[str]:
     repos = sorted(repos, key=lambda r: r["pushed_at"], reverse=True)
     lines = [
         f"### {title}",
@@ -91,6 +102,7 @@ def table(title: str, repos: list[dict], descriptions: dict[str, str]) -> list[s
         "|---|---|---|---|---|",
     ]
     lines += [row(r, descriptions) for r in repos]
+    lines += [private_row(entry) for entry in private or []]
     lines.append("")
     return lines
 
@@ -113,8 +125,9 @@ def render(config: dict) -> str:
                 print(f"skip {name}: not a public repository of {user}", file=sys.stderr)
                 continue
             members.append(repos[name])
-        if members:
-            lines += table(group["title"], members, descriptions)
+        private = group.get("private", [])
+        if members or private:
+            lines += table(group["title"], members, descriptions, private)
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=config.get("recent_days", 90))
     others = [
