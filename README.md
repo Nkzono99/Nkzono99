@@ -49,7 +49,7 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.6.0](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.6.0) | 2026-12-24 |
+| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.7.1](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.7.1) | 2026-12-25 |
 | [finbound](https://github.com/Nkzono99/finbound) | Internal boundary processing library for Fortran. | Fortran | [v0.7.2](https://github.com/Nkzono99/finbound/releases/tag/v0.7.2) | 2026-12-09 |
 | [ewald2p-recip](https://github.com/Nkzono99/ewald2p-recip) | Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges. | Fortran |  | 2026-03-19 |
 | [futils](https://github.com/Nkzono99/futils) | Utility library for Fortran. | Fortran |  | 2025-05-02 |
@@ -64,5 +64,6 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
+| [talus](https://github.com/Nkzono99/talus) | Distributed 3D tetrahedral electrostatic PIC with dielectric surface charging and particle-aware MPI load balancing | C++ | [v0.4.0](https://github.com/Nkzono99/talus/releases/tag/v0.4.0) | 2026-12-25 |
 | [profileops](https://github.com/Nkzono99/profileops) | Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files | Python |  | 2026-12-17 |
 <!-- projects:end -->
