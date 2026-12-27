@@ -22,7 +22,7 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.15.0](https://github.com/Nkzono99/sheath-model/releases/tag/v0.15.0) | 2026-12-23 |
+| [sheath-model](https://github.com/Nkzono99/sheath-model) | Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches. | Fortran | [v0.15.0](https://github.com/Nkzono99/sheath-model/releases/tag/v0.15.0) | 2026-12-26 |
 | [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran) | Fortran 2008 library for contact (triboelectric) charging of insulating grains, usable from DEM, BEM and particle-tracking codes. | Fortran | [v0.3.1](https://github.com/Nkzono99/tribocharging-fortran/releases/tag/v0.3.1) | 2026-12-17 |
 
 ### Analysis tools
@@ -49,7 +49,7 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.7.2](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.7.2) | 2026-12-25 |
+| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.7.2](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.7.2) | 2026-12-26 |
 | [finbound](https://github.com/Nkzono99/finbound) | Internal boundary processing library for Fortran. | Fortran | [v0.7.2](https://github.com/Nkzono99/finbound/releases/tag/v0.7.2) | 2026-12-09 |
 | [ewald2p-recip](https://github.com/Nkzono99/ewald2p-recip) | Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges. | Fortran |  | 2026-03-19 |
 | [futils](https://github.com/Nkzono99/futils) | Utility library for Fortran. | Fortran |  | 2025-05-02 |
@@ -64,6 +64,6 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [talus](https://github.com/Nkzono99/talus) | Distributed 3D tetrahedral electrostatic PIC with dielectric surface charging and particle-aware MPI load balancing | C++ | [v0.4.0](https://github.com/Nkzono99/talus/releases/tag/v0.4.0) | 2026-12-25 |
+| [talus](https://github.com/Nkzono99/talus) | Distributed 3D tetrahedral electrostatic PIC with dielectric surface charging and particle-aware MPI load balancing | C++ | [v0.4.0](https://github.com/Nkzono99/talus/releases/tag/v0.4.0) | 2026-12-26 |
 | [profileops](https://github.com/Nkzono99/profileops) | Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files | Python |  | 2026-12-17 |
 <!-- projects:end -->
