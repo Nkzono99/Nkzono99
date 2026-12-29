@@ -49,7 +49,7 @@ Kobe University, CS12 Lab · [Lab website](https://www.lab.kobe-u.ac.jp/csi-usui
 
 | Repository | Description | Language | Release | Last push |
 |---|---|---|---|---|
-| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.7.2](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.7.2) | 2026-12-27 |
+| [ohhelp2](https://github.com/Nkzono99/ohhelp2) | Independent OhHelp v2 line for MPI particle-in-cell load balancing | C | [v2.8.0](https://github.com/Nkzono99/ohhelp2/releases/tag/v2.8.0) | 2026-12-28 |
 | [finbound](https://github.com/Nkzono99/finbound) | Internal boundary processing library for Fortran. | Fortran | [v0.7.3](https://github.com/Nkzono99/finbound/releases/tag/v0.7.3) | 2026-12-27 |
 | [ewald2p-recip](https://github.com/Nkzono99/ewald2p-recip) | Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges. | Fortran |  | 2026-03-19 |
 | [futils](https://github.com/Nkzono99/futils) | Utility library for Fortran. | Fortran |  | 2025-05-02 |
